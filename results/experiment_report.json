@@ -1,0 +1,76 @@
+{
+  "design": "City switchback + burn-in",
+  "blocks_analysed": 98,
+  "primary_on_time_deliveries": {
+    "lift_pct": 4.57,
+    "se_pct": 1.65,
+    "ci95": [
+      1.33,
+      7.81
+    ],
+    "true_lift_pct": 4.18
+  },
+  "on_time_rate": {
+    "control": 74.7,
+    "change_pp": 2.85,
+    "se_pp": 0.74,
+    "true_change_pp": 3.25
+  },
+  "cost_per_order": {
+    "control": 6.0,
+    "change": 2.0,
+    "se": 0.0
+  },
+  "guardrail_earnings_per_active_hour": {
+    "control": 10.71,
+    "change": 2.02,
+    "se": 0.2
+  },
+  "orders_per_courier_hour": {
+    "control": 1.79,
+    "change": -0.193,
+    "se": 0.027
+  },
+  "segments": {
+    "peak": {
+      "lift_pct": 9.12,
+      "se_pct": 4.64,
+      "true_lift_pct": 4.62,
+      "extra_on_time_per_block_hour": 20.6,
+      "boost_cost_per_extra_on_time_delivery": 32.89,
+      "true_cost_per_extra_on_time_delivery": 57.69,
+      "blocks": 28
+    },
+    "off_peak": {
+      "lift_pct": 2.32,
+      "se_pct": 1.61,
+      "true_lift_pct": 3.9,
+      "extra_on_time_per_block_hour": 3.6,
+      "boost_cost_per_extra_on_time_delivery": 111.5,
+      "true_cost_per_extra_on_time_delivery": 64.51,
+      "blocks": 70
+    }
+  },
+  "power_by_duration": [
+    {
+      "days": 7,
+      "power": 0.515,
+      "mean_ci_width_pct": 8.38
+    },
+    {
+      "days": 14,
+      "power": 0.77,
+      "mean_ci_width_pct": 5.72
+    },
+    {
+      "days": 21,
+      "power": 0.955,
+      "mean_ci_width_pct": 4.6
+    },
+    {
+      "days": 28,
+      "power": 0.98,
+      "mean_ci_width_pct": 3.95
+    }
+  ]
+}

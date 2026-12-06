@@ -1,0 +1,6 @@
+design,truth,mean_estimate,sd_estimate,mean_se,coverage,units,bias,rmse
+Naive courier A/B,4.183,12.077,1.206,1.141,0.0,14,7.895,7.986
+Zone switchback,4.183,7.471,1.306,1.268,0.247,3626,3.289,3.538
+"City switchback, no burn-in",4.183,3.101,1.052,1.054,0.793,98,-1.081,1.508
+City switchback + burn-in,4.183,4.254,1.405,1.442,0.947,98,0.071,1.405
+District switchback + burn-in,4.183,5.541,1.51,1.587,0.88,686,1.359,2.03
