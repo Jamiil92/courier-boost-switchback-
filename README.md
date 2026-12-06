@@ -124,4 +124,4 @@ results/         CSV / JSON outputs and the chart
 
 ---
 
-Author: Jamiil Touré Ali · Data scientist, Ottawa · built as a portfolio project on marketplace experimentation, drawing on my work on dynamic pricing for ride-hailing and delivery.
+Author: Jamiil Touré Ali · built as a portfolio project on marketplace experimentation, drawing on my work on dynamic pricing for ride-hailing and delivery.
